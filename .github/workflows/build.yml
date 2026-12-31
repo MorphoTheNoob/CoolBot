@@ -1,0 +1,23 @@
+name: Build CoolBot
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build Windows
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Build CoolBot
+        uses: geode-sdk/build-geode-mod@main
+        with:
+          sdk: "6.1.0"
+          target: Win64
