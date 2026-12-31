@@ -5,6 +5,10 @@ project(CoolBot VERSION 1.0.0)
 
 set(CMAKE_CXX_STANDARD 23)
 set(CMAKE_CXX_STANDARD_REQUIRED ON)
+set(CMAKE_CXX_EXTENSIONS OFF)
+
+# Disable dependency tests
+set(BUILD_TESTING OFF CACHE BOOL "" FORCE)
 
 file(GLOB_RECURSE SOURCES CONFIGURE_DEPENDS
     src/*.cpp
@@ -27,8 +31,9 @@ CPMAddPackage(
 )
 
 target_link_libraries(${PROJECT_NAME}
-    libGDR
+    PRIVATE
     GDRconverter
+    libGDR
 )
 
 setup_geode_mod(${PROJECT_NAME})
