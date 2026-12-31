@@ -1,0 +1,11 @@
+{
+    "geode": "v6.1.0",
+    "gd": {
+        "win": "2.2091"
+    },
+    "id": "morphoyt.coolbot",
+    "name": "CoolBot",
+    "version": "v1.0.0",
+    "developer": "MorphoYT",
+    "description": "Record and replay Geometry Dash macros"
+}
